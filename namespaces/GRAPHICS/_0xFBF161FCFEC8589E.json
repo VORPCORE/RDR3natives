@@ -25,7 +25,7 @@
         "examples": [
             {
                 "lang": "lua",
-                "code": "CreateThread(function()\n    AnimpostfxPlay(\"ChapterTitle_IntroCh01\")\n    while true do\n        local hasEventTriggered1, isRegistered1 = AnimpostfxHasEventTriggered(\"ChapterTitle_IntroCh01\", 1, false)\n        local hasEventTriggered2, isRegistered2 = AnimpostfxHasEventTriggered(\"ChapterTitle_IntroCh01\", 2, false)\n        if (hasEventTriggered1) then\n            print(\"AnimpostfxHasEventTriggered('ChapterTitle_IntroCh01', 1, false,Citizen.PointerValueInt())\", hasEventTriggered1)\n        end\n        if (hasEventTriggered2) then\n            print(\"AnimpostfxHasEventTriggered('ChapterTitle_IntroCh01', 2, false,Citizen.PointerValueInt())\", hasEventTriggered2)\n        end\n        Wait(0)\n    end\nend)"
+                "code": "CreateThread(function()\n    AnimpostfxPlay(\"ChapterTitle_IntroCh01\")\n    while true do\n        local hasEventTriggered1, isRegistered1 = AnimpostfxHasEventTriggered(\"ChapterTitle_IntroCh01\", 1, false,Citizen.PointerValueInt())\n        local hasEventTriggered2, isRegistered2 = AnimpostfxHasEventTriggered(\"ChapterTitle_IntroCh01\", 2, false,Citizen.PointerValueInt())\n        if (hasEventTriggered1) then\n            print(\"hello)\", hasEventTriggered1)\n        end\n        if (hasEventTriggered2) then\n            print(\"hello)\", hasEventTriggered2)\n        end\n        Wait(0)\n    end\nend)"
             }
         ],
         "apiset": ""
